@@ -19,8 +19,8 @@
     <img align="center" src="https://i.giphy.com/LXxWO0pgGEma8W40A9.webp" height="300px" />
 </div>
 
-- 🔭 I’m currently working on **a LegalTech app idea**  
-- 🌱 I’m currently learning **Rust**  
+- 🔭 I’m currently building a category-defining **next-gen analytics platform**  
+- 🌱 I’m currently learning **LangFuse**  
 - 👯 I’m looking to collaborate on **projects using AI agents**  
 - 👨‍💻 All of my projects are available at [My Portfolio](https://pragyan-dutta.netlify.app/)  
 - 📫 Reach me at **pragyan.jyoti.dutta01@gmail.com**  
